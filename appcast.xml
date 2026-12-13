@@ -3,6 +3,21 @@
     <channel>
         <title>Zude</title>
         <item>
+            <title>1.8.0</title>
+            <pubDate>Sun, 13 Dec 2026 08:23:02 -0600</pubDate>
+            <sparkle:version>202612130800</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gold240sx.github.io/zude-updates/Zude-1.8.0.tar.xz" length="73314400" type="application/octet-stream" sparkle:edSignature="F2X5aUYXCAWqrYio4JDK9s/RxnAdUVao+hm0zkVA1k1sHTqoDqHrnBIHsobflMYMiA2bDgC69N8RItwbknxXBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202612130800-202611162206.delta" sparkle:deltaFrom="202611162206" length="10980566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eVmqJeM2KVyrU5SyvX0sF07TUr05BHnj+8iYQ/7W9GYRA2+xB0SK7Ul3MY2TM79BMgL+pLJEynpWiscODedtCQ=="/>
+                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202612130800-202611160234.delta" sparkle:deltaFrom="202611160234" length="10985722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RWhA/X5GnOXqa0J5dh88aUKIseHlPF7VycaWvO8PJdp7UPq27vhiDN2bySIe2LcSjqrVYiZXDwMIXovpTpw5AQ=="/>
+                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202612130800-202611150050.delta" sparkle:deltaFrom="202611150050" length="11060598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vgLJbwPVPOlqOgvCwhUNMSsl5iH7yH/jvTfai5fnTQwox3dSO0l5YCnl1gKEmN3IF/6R0jG1J6pg5nevE2E9AA=="/>
+                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202612130800-202611111921.delta" sparkle:deltaFrom="202611111921" length="15067942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="c0/tUPbWYRdZtMkWvM11LiJAoQLELyWOvOamU5ECOCYB1CVAP1lgCfAlFGljn4FQ3DghUfHgBS5l24wNxIXfAw=="/>
+                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202612130800-202611111832.delta" sparkle:deltaFrom="202611111832" length="15137926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kY11YJyKc0d3HrNq0F72bDb0lu+lYrIOK3izP+gYGgCvoK9rzuht24nnqizkYmrnYLGfusre9NZtg9kjjecNCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.7.2</title>
             <pubDate>Mon, 16 Nov 2026 22:32:13 -0600</pubDate>
             <sparkle:version>202611162206</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611160234-202611111832.delta" sparkle:deltaFrom="202611111832" length="11109706" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M+ZkaxVBJoAYufH7jma6ZLkYF2nhwQKokeW9bII5xTzClJiACUGSwibz8LQzDnpYyj5p0GRc25YxdLNeBYdDAg=="/>
                 <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611160234-202611101258.delta" sparkle:deltaFrom="202611101258" length="21327054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KN52dG0lhlQRqRkM0M+08+ijDG5baoHHwgM/QSwlNOmvF37h31yNH4myZDFJp8cuBFWSjGT1Pqkhyg6/ZIYmAA=="/>
                 <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611160234-202611082251.delta" sparkle:deltaFrom="202611082251" length="22101486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XqAjWoFzMLFnT1Eq3UofQV1+xBnddoxEh4XqwTqZHrL8HcJNdZyGWYUq8M6wrlVz4Hmk79IRSuzUUd7ZAt1FAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.7.0</title>
-            <pubDate>Sun, 15 Nov 2026 01:11:16 -0600</pubDate>
-            <sparkle:version>202611150050</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://gold240sx.github.io/zude-updates/Zude-1.7.0.zip" length="102149674" type="application/octet-stream" sparkle:edSignature="wf+kHCCahGCQVILSXzKLORSoZWw8UAnSXmR1MVyUhhNeNOyPYBOgptEzsy+tR/h/GkoFZtsO9wrVifjWlqxlAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611150050-202611111921.delta" sparkle:deltaFrom="202611111921" length="10939674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lmc8JFVwJZwMOByJ2zDOAPNxd8GNcAZfVjZB/Bjr75wVSt71N5svnw4iTOQShtG3mwGCVYw6AcWJMXZlxVsQAQ=="/>
-                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611150050-202611111832.delta" sparkle:deltaFrom="202611111832" length="11006730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zRj3ZZk87lG65pqEIILS5R6RbPwOJ1NsoEenl2Cxltc9uuh/tHiWV7E/7xcXv25rAlCgD2hCswl8SZpj80g3CQ=="/>
-                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611150050-202611101258.delta" sparkle:deltaFrom="202611101258" length="21244978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5Wmpb6WltVaaraiE4cyeski3wLDF2qbS2TP4MdP8zCv4w2LgVro2rlzm1nTyhxeqX8nGJ1gOPWA4bs0GdW4mBg=="/>
-                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611150050-202611082251.delta" sparkle:deltaFrom="202611082251" length="22025910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0n1i9Gg++hrhKIQyulNfuLKM3vlXozC0PmFqJixxn+E4m2/cdbe89T7yO/DkswgcPM5XAGONmJXNCcNXF9AlAA=="/>
-                <enclosure url="https://gold240sx.github.io/zude-updates/Zude202611150050-202611082011.delta" sparkle:deltaFrom="202611082011" length="22040666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v8wR4Zo6xLHZbnr8Mn7NBCdGdOfdn+oPBcvDH7clJgqzMQ4tkhlUK/hxaoADp52jhiSs+BphNN1B+2rrh3M4Dw=="/>
             </sparkle:deltas>
         </item>
     </channel>
